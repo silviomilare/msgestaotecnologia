@@ -1,0 +1,601 @@
+{
+ "fonte": "Documentacao_de_Apoio_ao_PGDAS-D_2027.v2.zip (De_para_atividades.xlsx), Receita Federal, dez/2026",
+ "nova_para_antiga": [
+  {
+   "codigo": "1",
+   "descricao": "Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I",
+   "relacionadas": [
+    {
+     "codigo": "1",
+     "descricao": "Revenda de mercadorias, exceto para o exterior sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "2",
+     "descricao": "Revenda de mercadorias, exceto para o exterior com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "3",
+     "descricao": "Revenda de mercadorias para o exterior"
+    },
+    {
+     "codigo": "4",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "5",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "6",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte para o exterior"
+    }
+   ]
+  },
+  {
+   "codigo": "2",
+   "descricao": "Operações com os demais bens materiais, sem incidência de ICMS - Anexo I",
+   "relacionadas": []
+  },
+  {
+   "codigo": "3",
+   "descricao": "Venda de mercadorias industrializadas pelo contribuinte, com industrialização incentivada na Zona Franca de Manaus - Anexo II",
+   "relacionadas": [
+    {
+     "codigo": "4",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "5",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído tributário do ICMS deve utilizar essa opção)"
+    },
+    {
+     "codigo": "6",
+     "descricao": "Venda de mercadorias industrializadas pelo contribuinte para o exterior"
+    }
+   ]
+  },
+  {
+   "codigo": "4",
+   "descricao": "Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II",
+   "relacionadas": []
+  },
+  {
+   "codigo": "5",
+   "descricao": "Prestação de serviços de transporte intermunicipal e interestadual de carga ou de passageiros autorizados no inciso VI do art. 17 da LC 123 - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "34",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Transporte sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)"
+    },
+    {
+     "codigo": "35",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Transporte com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)"
+    },
+    {
+     "codigo": "38",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, para o exterior, Transporte"
+    }
+   ]
+  },
+  {
+   "codigo": "6",
+   "descricao": "Prestação de serviços de comunicação - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "36",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Comunicação sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)"
+    },
+    {
+     "codigo": "37",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Comunicação com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)"
+    },
+    {
+     "codigo": "39",
+     "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, para o exterior, Comunicação"
+    }
+   ]
+  },
+  {
+   "codigo": "7",
+   "descricao": "Prestação de serviços, cessão de direitos, de uso ou de espaço com incidência do ISS, tributados exclusivamente pelo Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "13",
+     "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "14",
+     "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "15",
+     "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "30",
+     "descricao": "Prestação de serviços para o exterior, Não sujeitos ao fator “r” e tributados pelo Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "8",
+   "descricao": "Prestação de serviços contábeis autorizados a pagar o ISS em valor fixo em guia do Município - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "9",
+     "descricao": "Prestação de serviços, exceto para o exterior, escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do Município"
+    },
+    {
+     "codigo": "28",
+     "descricao": "Prestação de serviços para o exterior, Escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do Município"
+    }
+   ]
+  },
+  {
+   "codigo": "9",
+   "descricao": "Prestação de serviços - Sujeitos ao Fator “R” – Anexo III ou V",
+   "relacionadas": [
+    {
+     "codigo": "10",
+     "descricao": "Prestação de serviços, exceto para o exterior sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "11",
+     "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "12",
+     "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao fator “r”, com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "29",
+     "descricao": "Prestação de serviços para o exterior, Sujeitos ao fator “r”"
+    }
+   ]
+  },
+  {
+   "codigo": "10",
+   "descricao": "Prestação de serviços de transporte municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros relacionados no subitem 16.01 da lista anexa à LC 116/2003 - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "25",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "26",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "27",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, com retenção/substituição tributária de ISS"
+    }
+   ]
+  },
+  {
+   "codigo": "11",
+   "descricao": "Locação de bens móveis e operações com serviços, bens imateriais e direitos, inclusive com bens imóveis, sem incidência de ISS - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "7",
+     "descricao": "Locação de bens móveis, exceto para o exterior"
+    },
+    {
+     "codigo": "8",
+     "descricao": "Locação de bens móveis para o exterior"
+    }
+   ]
+  },
+  {
+   "codigo": "12",
+   "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "19",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "20",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "21",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "32",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003, para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "13",
+   "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo IV",
+   "relacionadas": [
+    {
+     "codigo": "22",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "23",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "24",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "33",
+     "descricao": "Prestação de Serviços relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003, para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV"
+    }
+   ]
+  },
+  {
+   "codigo": "14",
+   "descricao": "Prestação de serviços - Anexo IV",
+   "relacionadas": [
+    {
+     "codigo": "16",
+     "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "17",
+     "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "18",
+     "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "31",
+     "descricao": "Prestação de serviços para o exterior, Sujeitos ao Anexo IV"
+    },
+    {
+     "codigo": "40",
+     "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)"
+    },
+    {
+     "codigo": "41",
+     "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento"
+    },
+    {
+     "codigo": "42",
+     "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Com retenção/substituição tributária de ISS"
+    },
+    {
+     "codigo": "43",
+     "descricao": "Atividades com incidência simultânea de IPI e de ISS para o exterior"
+    }
+   ]
+  }
+ ],
+ "antiga_para_nova": [
+  {
+   "codigo": "1",
+   "descricao": "Revenda de mercadorias, exceto para o exterior sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto tributário do ICMS deve utilizar essa opção)",
+   "relacionadas": [
+    {
+     "codigo": "1",
+     "descricao": "Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I"
+    }
+   ]
+  },
+  {
+   "codigo": "2",
+   "descricao": "Revenda de mercadorias, exceto para o exterior com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído tributário do ICMS deve utilizar essa opção)",
+   "relacionadas": []
+  },
+  {
+   "codigo": "3",
+   "descricao": "Revenda de mercadorias para o exterior",
+   "relacionadas": []
+  },
+  {
+   "codigo": "4",
+   "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior sem substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituto tributário do ICMS deve utilizar essa opção)",
+   "relacionadas": [
+    {
+     "codigo": "1 ou 3",
+     "descricao": "Revenda de mercadorias, venda de mercadorias industrializadas pelo contribuinte - Anexo I"
+    }
+   ]
+  },
+  {
+   "codigo": "5",
+   "descricao": "Venda de mercadorias industrializadas pelo contribuinte, exceto para o exterior com substituição tributária/tributação monofásica/antecipação com encerramento de tributação (o substituído tributário do ICMS deve utilizar essa opção)",
+   "relacionadas": []
+  },
+  {
+   "codigo": "6",
+   "descricao": "Venda de mercadorias industrializadas pelo contribuinte para o exterior",
+   "relacionadas": []
+  },
+  {
+   "codigo": "7",
+   "descricao": "Locação de bens móveis, exceto para o exterior",
+   "relacionadas": [
+    {
+     "codigo": "11",
+     "descricao": "Locação de bens móveis e operações com serviços, bens imateriais e direitos, inclusive com bens imóveis, sem incidência de ISS - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "8",
+   "descricao": "Locação de bens móveis para o exterior",
+   "relacionadas": []
+  },
+  {
+   "codigo": "9",
+   "descricao": "Prestação de serviços, exceto para o exterior, escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do Município",
+   "relacionadas": [
+    {
+     "codigo": "8",
+     "descricao": "Prestação de serviços contábeis autorizados a pagar o ISS em valor fixo em guia do Município - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "10",
+   "descricao": "Prestação de serviços, exceto para o exterior sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "9",
+     "descricao": "Prestação de serviços - Sujeitos ao Fator “R” – Anexo III ou V"
+    }
+   ]
+  },
+  {
+   "codigo": "11",
+   "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao fator “r”, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "12",
+   "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao fator “r”, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "13",
+   "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "7",
+     "descricao": "Prestação de serviços, cessão de direitos, de uso ou de espaço com incidência do ISS, tributados exclusivamente pelo Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "14",
+   "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "15",
+   "descricao": "Prestação de serviços, exceto para o exterior, não sujeitos ao fator “r” e tributados pelo Anexo III, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "16",
+   "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "14",
+     "descricao": "Prestação de serviços - Anexo IV"
+    }
+   ]
+  },
+  {
+   "codigo": "17",
+   "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "18",
+   "descricao": "Prestação de serviços, exceto para o exterior, sujeitos ao Anexo IV, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "19",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "12",
+     "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "20",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "21",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "22",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "13",
+     "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo IV"
+    }
+   ]
+  },
+  {
+   "codigo": "23",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "24",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "25",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": [
+    {
+     "codigo": "10",
+     "descricao": "Prestação de serviços de transporte municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros relacionados no subitem 16.01 da lista anexa à LC 116/2003 - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "26",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "27",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02, 7.05 e 16.1 da lista anexa à LC 116/2003, exceto para o exterior, Serviços de transporte coletivo municipal rodoviário, metroviário, ferroviário e aquaviário de passageiros, com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "28",
+   "descricao": "Prestação de serviços para o exterior, Escritórios de serviços contábeis autorizados pela legislação municipal a pagar o ISS em valor fixo em guia do Município",
+   "relacionadas": [
+    {
+     "codigo": "8",
+     "descricao": "Prestação de serviços contábeis autorizados a pagar o ISS em valor fixo em guia do Município - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "29",
+   "descricao": "Prestação de serviços para o exterior, Sujeitos ao fator “r”",
+   "relacionadas": [
+    {
+     "codigo": "9",
+     "descricao": "Prestação de serviços - Sujeitos ao Fator “R” – Anexo III ou V"
+    }
+   ]
+  },
+  {
+   "codigo": "30",
+   "descricao": "Prestação de serviços para o exterior, Não sujeitos ao fator “r” e tributados pelo Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "7",
+     "descricao": "Prestação de serviços, cessão de direitos, de uso ou de espaço com incidência do ISS, tributados exclusivamente pelo Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "31",
+   "descricao": "Prestação de serviços para o exterior, Sujeitos ao Anexo IV",
+   "relacionadas": [
+    {
+     "codigo": "14",
+     "descricao": "Prestação de serviços - Anexo IV"
+    }
+   ]
+  },
+  {
+   "codigo": "32",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003, para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo III",
+   "relacionadas": [
+    {
+     "codigo": "12",
+     "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "33",
+   "descricao": "Prestação de Serviços relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003, para o exterior, Serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 e tributados pelo Anexo IV",
+   "relacionadas": [
+    {
+     "codigo": "13",
+     "descricao": "Prestação de serviços da área da construção civil relacionados nos subitens 7.02 e 7.05 da lista anexa à LC 116/2003 - Anexo IV"
+    }
+   ]
+  },
+  {
+   "codigo": "34",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Transporte sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)",
+   "relacionadas": [
+    {
+     "codigo": "5",
+     "descricao": "Prestação de serviços de transporte intermunicipal e interestadual de carga ou de passageiros autorizados no inciso VI do art. 17 da LC 123 - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "35",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Transporte com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)",
+   "relacionadas": []
+  },
+  {
+   "codigo": "36",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Comunicação sem substituição tributária de ICMS (o substituto tributário deve utilizar essa opção)",
+   "relacionadas": [
+    {
+     "codigo": "6",
+     "descricao": "Prestação de serviços de comunicação - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "37",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, exceto para o exterior, Comunicação com substituição tributária de ICMS (o substituído tributário deve utilizar essa opção)",
+   "relacionadas": []
+  },
+  {
+   "codigo": "38",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, para o exterior, Transporte",
+   "relacionadas": [
+    {
+     "codigo": "5",
+     "descricao": "Prestação de serviços de transporte intermunicipal e interestadual de carga ou de passageiros autorizados no inciso VI do art. 17 da LC 123 - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "39",
+   "descricao": "Serviços de comunicação; de transporte intermunicipal e interestadual de carga; e de transporte intermunicipal e interestadual de passageiros autorizados no inciso VI do art. 17 da LC 123, para o exterior, Comunicação",
+   "relacionadas": [
+    {
+     "codigo": "6",
+     "descricao": "Prestação de serviços de comunicação - Anexo III"
+    }
+   ]
+  },
+  {
+   "codigo": "40",
+   "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Sem retenção/substituição tributária de ISS, com ISS devido a outro(s) Município(s)",
+   "relacionadas": []
+  },
+  {
+   "codigo": "41",
+   "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Sem retenção/substituição tributária de ISS, com ISS devido ao próprio Município do estabelecimento",
+   "relacionadas": []
+  },
+  {
+   "codigo": "42",
+   "descricao": "Atividades com incidência simultânea de IPI e de ISS, exceto para o exterior, Com retenção/substituição tributária de ISS",
+   "relacionadas": []
+  },
+  {
+   "codigo": "43",
+   "descricao": "Atividades com incidência simultânea de IPI e de ISS para o exterior",
+   "relacionadas": [
+    {
+     "codigo": "2",
+     "descricao": "Operações com os demais bens materiais, sem incidência de ICMS - Anexo I"
+    },
+    {
+     "codigo": "4",
+     "descricao": "Operações com os demais bens materiais, com industrialização incentivada na Zona Franca de Manaus, sem incidência de ICMS - Anexo II"
+    },
+    {
+     "codigo": "11",
+     "descricao": "Locação de bens móveis e operações com serviços, bens imateriais e direitos, inclusive com bens imóveis, sem incidência de ISS - Anexo III"
+    }
+   ]
+  }
+ ]
+}
